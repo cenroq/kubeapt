@@ -13,6 +13,8 @@ import (
 	"github.com/cenroq/kubeapt/v2/internal/logging"
 )
 
+
+// When changing, align flake.nix too
 const appVersion = "2.2.0"
 
 var (
